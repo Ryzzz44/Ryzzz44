@@ -16,6 +16,7 @@ query($login: String!) {
     repositories(ownerAffiliations: OWNER, isFork: false, privacy: PUBLIC, first: 100) {
       totalCount
       nodes {
+        name
         stargazerCount
         languages(first: 10, orderBy: {field: SIZE, direction: DESC}) {
           edges { size node { name } }
@@ -45,6 +46,8 @@ def fetch():
     u = body["data"]["user"]
     langs = {}
     for repo in u["repositories"]["nodes"]:
+        if repo["name"].lower() == LOGIN.lower():
+            continue  # skip this profile repo's own script
         for e in repo["languages"]["edges"]:
             langs[e["node"]["name"]] = langs.get(e["node"]["name"], 0) + e["size"]
     cal = u["contributionsCollection"]["contributionCalendar"]
@@ -117,7 +120,7 @@ def render(d, t):
             out.append(text(gx + wi * (s + g), gy - 10, MONTHS[m - 1], 12, t["sub"]))
             last_month = m
         for di, c in enumerate(w):
-            lvl = 0 if c == 0 else min(4, 1 + int(3 * c / peak))
+            lvl = 0 if c == 0 else min(4, 1 + int(3 * (c / peak) ** 0.5))
             out.append(f'<rect x="{gx+wi*(s+g):.1f}" y="{gy+di*(s+g)}" width="{s}" height="{s}" rx="3" fill="{t["heat"][lvl]}"/>')
 
     # Languages panel: one stacked bar plus legend
