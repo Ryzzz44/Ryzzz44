@@ -1,6 +1,6 @@
 ## Hi, I'm Samuel ![Profile views](https://komarev.com/ghpvc/?username=Ryzzz44&label=views&color=0e75b6&style=flat)
 
-IT student at CIT-U (3rd year), based in Cebu. Mostly building web apps for school right now, plus some Java on the side. Currently busy with our capstone.
+I'm Samuel Ong Salado, 21, from Cebu City. I'm a third-year BSIT student at CIT-U, mostly building web apps for school right now, plus some Java on the side. Currently busy with our capstone.
 
 **Some things I've worked on**
 
