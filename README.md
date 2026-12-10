@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
-  <img alt="Samuel Ong Salado, BSIT student at CIT-U, Cebu City" src="assets/header-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.png">
+  <img alt="Samuel Ong Salado, BSIT student at CIT-U, Cebu City" src="assets/header-light.png" width="100%">
 </picture>
 
 <br>
