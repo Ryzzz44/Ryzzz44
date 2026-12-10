@@ -9,6 +9,15 @@ I'm Samuel, 21, a third-year BSIT student at Cebu Institute of Technology – Un
 
 <img src="https://komarev.com/ghpvc/?username=Ryzzz44&label=profile%20views&color=2E86AB&style=flat-square" alt="Profile views">
 
+### At a glance
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/dashboard-dark.svg">
+  <img alt="GitHub stats: contributions, repositories, stars, followers, activity heatmap and languages" src="assets/dashboard-light.svg" width="100%">
+</picture>
+
+<sub>Updated daily from my GitHub data.</sub>
+
 ### Projects
 
 <table>
@@ -50,10 +59,3 @@ I'm Samuel, 21, a third-year BSIT student at Cebu Institute of Technology – Un
     <td><img src="https://skillicons.dev/icons?i=git,github,vscode,figma&perline=8" height="36"></td>
   </tr>
 </table>
-
-### Activity
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=Ryzzz44&hide_border=true&background=13293D&ring=2E86AB&fire=F2B33D&currStreakNum=F7F9FB&sideNums=F7F9FB&currStreakLabel=9FB3C4&sideLabels=9FB3C4&dates=9FB3C4&stroke=1C3A52">
-  <img alt="Contribution streak" src="https://streak-stats.demolab.com?user=Ryzzz44&hide_border=true&background=EEF3F7&ring=2E86AB&fire=E0A12A&currStreakNum=13293D&sideNums=13293D&currStreakLabel=5B6B7A&sideLabels=5B6B7A&dates=5B6B7A&stroke=DCE5EC">
-</picture>
