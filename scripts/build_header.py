@@ -48,7 +48,8 @@ def screen(t):
     hold=0.78
     im=Image.new('RGBA',(SW,SH))
     if frac<hold: im.alpha_composite(SL[i]); return im
-    p=(frac-hold)/(1-hold); p=p*p*(3-2*p); off=int(SW*p)
+    p=(frac-hold)/(1-hold); p=1-(1-p)**4  # GSAP power3.out
+    off=int(SW*p)
     im.alpha_composite(SL[i],(-off,0)); im.alpha_composite(SL[(i+1)%n],(SW-off,0)); return im
 
 def phone(scr, k):
@@ -67,12 +68,12 @@ def phone(scr, k):
     sd.polygon([(PW*0.55,0),(PW,0),(PW,PH*0.35)],fill=(255,255,255,28)); ph=Image.alpha_composite(ph,Image.composite(sheen,Image.new('RGBA',(PW,PH)),ph.split()[3]))
     ph=ph.rotate(-8,resample=Image.BICUBIC,expand=True); return ph.resize((int(ph.width*0.8),int(ph.height*0.8)),Image.LANCZOS)
 
-def frames(photo,logo,N=72):
+def frames(photo,logo,N=96):
     bg=base(photo,logo); out=[]
     n=len(SL)
     for fi in range(N):
         t=fi/N*n
-        bob=math.sin(2*math.pi*fi/(N/2))  # two bobs per loop
+        ph_=fi/(N/2)%1; bob=-math.cos(2*math.pi*ph_)  # sine.inOut yoyo, like gsap.to(y, {yoyo:true, ease:'sine.inOut'})
         ph=phone(screen(t), int(t+0.22)%n if (t-int(t))>0.89 else int(t)%n)
         fr=bg.copy()
         cx=W-150*S; cy=H//2 + int(-7*S*bob)
@@ -97,5 +98,5 @@ if __name__=='__main__':
         # transparent corners -> index 255
         p.paste(255,mask=Image.eval(mask,lambda v:255-v))
         q.append(p)
-    q[0].save(sys.argv[3],save_all=True,append_images=q[1:],duration=70,loop=0,optimize=False,transparency=255,disposal=1)
+    q[0].save(sys.argv[3],save_all=True,append_images=q[1:],duration=55,loop=0,optimize=False,transparency=255,disposal=1)
     fs[0].save('/tmp/phone_f0.png'); fs[60].save('/tmp/phone_f60.png')
