@@ -11,4 +11,4 @@ Rebuild (needs Chrome, ffmpeg, gifsicle):
     npm i gsap playwright-core
     node scripts/gsap-header/capture.js /tmp/raw.gif campus.html campus.js   # prints the frames folder
     python scripts/gsap-header/to_gif.py <frames folder> /tmp/h.gif 15
-    gifsicle -O3 /tmp/h.gif -o assets/header.gif
+    gifsicle -O3 /tmp/h.gif -o assets/header-campus-gsap.gif

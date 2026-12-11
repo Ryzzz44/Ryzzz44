@@ -1,4 +1,4 @@
-<img alt="Samuel Ong Salado, BSIT student at CIT-U, Cebu City" src="assets/header.gif" width="100%">
+<img alt="Samuel Ong Salado, BSIT student at CIT-U, Cebu City" src="assets/header-campus-gsap.gif" width="100%">
 
 <br>
 
