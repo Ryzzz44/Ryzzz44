@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<!-- Campus + phone profile header, animated with GSAP (campus.js). Recorded to assets/header.gif by capture.js. -->
+<html><head><meta charset="utf-8"><style>
+  html,body{margin:0;background:transparent}
+  .b{position:relative;width:1200px;height:280px;border-radius:16px;overflow:hidden;font-family:Inter,"Segoe UI",Arial,sans-serif;color:#F7F9FB;background:#13293D}
+  .photo{position:absolute;inset:0;background:url(../../assets/campus.png) center 46%/cover}
+  .scrim{position:absolute;inset:0;background:linear-gradient(90deg,rgba(14,32,52,.96) 0%,rgba(14,32,52,.86) 32%,rgba(14,32,52,.45) 62%,rgba(14,32,52,.22) 100%)}
+  .logo{position:absolute;left:52px;top:78px;width:124px;height:124px}
+  .name{position:absolute;left:200px;top:74px;margin:0;font:800 56px/1 Inter;letter-spacing:-1.2px;white-space:nowrap}
+  .name .line{display:block;overflow:hidden;padding:4px 0 14px}
+  .role{position:absolute;left:202px;top:158px;color:#CDDCE8;font:400 22px/1 Inter}
+  .bar{position:absolute;left:202px;top:200px;width:48px;height:4px;border-radius:2px;background:#F2B33D;transform-origin:left}
+  .grid{position:absolute;left:790px;top:72px;display:grid;grid-template-columns:repeat(7,14px);gap:5px}
+  .grid i{width:14px;height:14px;border-radius:3px;background:rgba(19,41,61,.82);display:block}
+  .shadow{position:absolute;left:1000px;top:252px;width:100px;height:14px;border-radius:50%;background:rgba(0,0,0,.45);filter:blur(6px)}
+  .phone{position:absolute;left:998px;top:30px;width:104px;height:214px;border-radius:20px;background:#16181E;border:2px solid #5A6270;box-sizing:border-box;padding:6px;rotate:-8deg}
+  .screen{position:relative;width:100%;height:100%;border-radius:14px;overflow:hidden}
+  .slides{display:flex;height:100%}
+  .slide{flex:0 0 100%;min-width:0;overflow:hidden;height:100%;box-sizing:border-box;padding:24px 9px 0;color:#fff;position:relative}
+  .slide small{display:block;font:400 6px/1 Inter;opacity:.8}
+  .slide em{display:block;font:600 8px/1 Inter;font-style:normal;opacity:.85;margin-top:16px}
+  .slide b{display:block;font:800 13px/1.05 Inter;margin-top:5px;letter-spacing:-.2px}
+  .slide p{margin:8px 0 0;font:400 8px/1.35 Inter;opacity:.9}
+  .slide .cta{position:absolute;left:9px;right:9px;bottom:22px;height:16px;border-radius:8px;background:#fff;font:600 7px/16px Inter;text-align:center}
+  .notch{position:absolute;left:50%;top:10px;width:7px;height:7px;margin-left:-3.5px;border-radius:50%;background:#0A0A0E;z-index:2}
+  .dots{position:absolute;left:0;right:0;bottom:8px;display:flex;justify-content:center;gap:3px;z-index:2}
+  .dots span{width:4px;height:4px;border-radius:50%;background:rgba(255,255,255,.45)}
+  .sheen{position:absolute;inset:0;background:linear-gradient(215deg,rgba(255,255,255,.12) 0 22%,transparent 22%);z-index:3;pointer-events:none}
+</style></head><body>
+<div class="b" id="banner">
+  <div class="photo"></div><div class="scrim"></div>
+  <img class="logo" src="../../assets/citu-logo.png" alt="">
+  <h1 class="name"><span class="line">Samuel Ong Salado</span></h1>
+  <div class="role">BSIT student at CIT-U, Cebu City</div>
+  <div class="bar"></div>
+  <div class="grid" id="grid"></div>
+  <div class="shadow"></div>
+  <div class="phone"><div class="screen">
+    <div class="notch"></div>
+    <div class="slides">
+      <div class="slide" style="background:linear-gradient(#2E86AB,#13293D)"><small>Ad – sponsored by me</small><em>Group project</em><b>DormSweet<br>Dorm</b><p>Find your safe space near campus.</p><div class="cta" style="color:#2E86AB">View on GitHub</div></div>
+      <div class="slide" style="background:linear-gradient(#F2B33D,#A06414);color:#14182A"><small>Ad – sponsored by me</small><em>Web app</em><b>QueueLess</b><p>Built with HTML. Open source.</p><div class="cta" style="background:#14182A;color:#F2B33D">View on GitHub</div></div>
+      <div class="slide" style="background:linear-gradient(#6E3CB4,#281450)"><small>Ad – sponsored by me</small><em>Java</em><b>JavaFX<br>Projects</b><p>Desktop apps from my Java classes.</p><div class="cta" style="color:#6E3CB4">View on GitHub</div></div>
+      <div class="slide" style="background:linear-gradient(#1E1E28,#465064)"><small>Ad – sponsored by me</small><em>Portfolio</em><b>See my<br>work</b><p>Animated with GSAP.</p><div class="cta" style="color:#1E1E28">Follow me</div></div>
+    </div>
+    <div class="dots"><span></span><span></span><span></span><span></span></div>
+    <div class="sheen"></div>
+  </div></div>
+</div>
+</body></html>
