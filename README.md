@@ -35,7 +35,7 @@ I'm Samuel, 21, a third-year BSIT student at Cebu Institute of Technology – Un
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/Ryzzz44/Portfolio"><b>Portfolio</b></a><br>
-      <sub>My personal site.</sub>
+      <sub>My personal site, animated with GSAP.</sub>
     </td>
   </tr>
 </table>

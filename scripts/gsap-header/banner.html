@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<!-- Profile header, animated with GSAP. Rendered to assets/header.gif by capture.js
+     (GitHub READMEs can't run JavaScript, so the GSAP timeline is recorded frame by frame). -->
+<html><head><meta charset="utf-8"><style>
+  html,body{margin:0;background:transparent}
+  .b{position:relative;width:1200px;height:280px;border-radius:16px;overflow:hidden;background:#13293D;font-family:Inter,"Segoe UI",Arial,sans-serif;color:#F7F9FB}
+  .eyebrow{position:absolute;left:56px;top:52px;color:#F2B33D;font:600 13px/1 Inter;letter-spacing:3px;text-transform:uppercase}
+  .name{position:absolute;left:52px;top:72px;margin:0;font:800 58px/1 Inter;letter-spacing:-1.5px;white-space:nowrap}
+  .name .line{display:block;overflow:hidden;padding:4px 0 14px}
+  .role{position:absolute;left:56px;top:160px;color:#9FB3C4;font:400 24px/1 Inter}
+  .bar{position:absolute;left:56px;top:204px;width:56px;height:5px;border-radius:3px;background:#F2B33D;transform-origin:left}
+  .grid{position:absolute;left:700px;top:56px;display:grid;grid-template-columns:repeat(19,18px);gap:6px}
+  .grid i{width:18px;height:18px;border-radius:4px;background:#1C3A52;display:block}
+</style></head><body>
+<div class="b" id="banner">
+  <div class="eyebrow">Portfolio · BSIT · CIT-U</div>
+  <h1 class="name"><span class="line">Samuel Ong Salado</span></h1>
+  <div class="role">BSIT student at CIT-U, Cebu City</div>
+  <div class="bar"></div>
+  <div class="grid" id="grid"></div>
+</div>
+</body></html>
